@@ -1,6 +1,6 @@
 # Both official image indexes include Linux amd64 and arm64 variants. Matching
 # Bookworm bases keep the copied Node executable and C++ runtime ABI compatible.
-FROM node:24.22.2-bookworm-slim@sha256:01d566e8d94d8c619591d78652babfccd3c6992a3dffa9ed5ab39e11cf6c70e9 AS node-dependencies
+FROM node:26.14.0-bookworm-slim@sha256:c54438ba7af5c051f986abcbd084d07111a0c442343f3c27941806a4dddcb57c AS node-dependencies
 
 WORKDIR /opt/outage
 COPY package.json package-lock.json ./
